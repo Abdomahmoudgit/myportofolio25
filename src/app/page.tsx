@@ -1,7 +1,18 @@
+import Hero from "@/components/Hero";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1 className="text-4xl font-bold">Welcome to Next.js!</h1>
+    <main className="relative bg-black-100 flex justify-center items-center flex-col mx-auto sm:px-10 px-5 overflow-hidden">
+      <div className="max-w-7xl w-full">
+        {/* <FloatingNav navItems={navItems} /> */}
+        <Hero />
+        {/* <Grid />
+        <RecentProjects />
+        <Clients />
+        <Experience />
+        <Approach />
+        <Footer /> */}
+      </div>
     </main>
   );
 }
